@@ -1,0 +1,19 @@
+.search-bar {
+  flex: 1;
+  max-width: 360px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .search-bar {
+    max-width: none;
+    flex-basis: 100%;
+  }
+}
